@@ -12,5 +12,14 @@ def count_unique_letters(text):
                 unique_letter_counts[letter] = 1
                   
         return unique_letter_counts
+def sort_on(items):
+      return items["num"]
         
-
+def sort_unique_letters_by_count(unique_letter_counts):
+      sorted_letter_counts = []
+      for letter in unique_letter_counts:
+            count = unique_letter_counts[letter]
+            sorted_letter_counts.append({"char": letter, "num": count})
+    
+      sorted_letter_counts.sort(reverse=True, key=sort_on)               
+      return sorted_letter_counts
